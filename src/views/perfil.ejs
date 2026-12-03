@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#ff6200">
+  <meta name="description" content="Perfil demonstrativo de uma API educacional, com informações fictícias.">
+  <title><%= titulo %> | Projeto educacional</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <a class="link-pular" href="#conteudo-principal">Pular para o conteúdo principal</a>
+
+  <div class="aviso-educacional" role="note" aria-label="Aviso sobre esta demonstração">
+    <span class="aviso-educacional__marca" aria-hidden="true"></span>
+    <p>
+      <strong>Projeto educacional independente.</strong>
+      Não é um serviço do Itaú e não solicita senhas ou dados bancários.
+    </p>
+  </div>
+
+  <header class="cabecalho">
+    <div class="cabecalho__marca">
+      <img
+        class="logo-itau"
+        src="https://upload.wikimedia.org/wikipedia/commons/1/19/Ita%C3%BA_Unibanco_logo_2023.svg"
+        alt="Logomarca Itaú, usada como referência visual educacional"
+        width="64"
+        height="64">
+      <div>
+        <p class="cabecalho__sobretitulo">AMBIENTE DE ESTUDO</p>
+        <p class="cabecalho__titulo">API de perfil</p>
+      </div>
+    </div>
+    <p class="cabecalho__etiqueta">DEMONSTRAÇÃO</p>
+  </header>
+
+  <main id="conteudo-principal" class="conteudo">
+    <section class="introducao" aria-labelledby="titulo-principal">
+      <div class="introducao__conteudo">
+        <p class="introducao__linha">DESENVOLVIMENTO DE APIS <span aria-hidden="true">/</span> NODE.JS</p>
+        <h1 id="titulo-principal">Seu perfil,<br>com clareza.</h1>
+        <p class="introducao__texto">
+          Informações de demonstração organizadas para uma leitura rápida e acessível.
+        </p>
+      </div>
+      <div class="introducao__rota" aria-label="Rota da API: método GET, caminho perfil">
+        <span class="introducao__rota-metodo" aria-hidden="true">GET</span>
+        <code>/perfil</code>
+      </div>
+    </section>
+
+    <article class="cartao-perfil" aria-labelledby="nome-perfil">
+      <div class="cartao-perfil__faixa" aria-hidden="true"></div>
+
+      <div class="cartao-perfil__conteudo">
+        <div class="cartao-perfil__cabecalho">
+          <div>
+            <p class="rotulo-secao">VISÃO GERAL DO PERFIL</p>
+            <h2 id="nome-perfil"><%= perfil.nome %></h2>
+            <p class="cartao-perfil__descricao">Dados cadastrados para esta demonstração.</p>
+          </div>
+
+          <% const classeStatus = perfil.online ? 'status status--online' : 'status status--offline'; %>
+          <% const textoStatus = perfil.online ? 'Online' : 'Offline'; %>
+          <p class="<%= classeStatus %>" role="status">
+            <span class="status__ponto" aria-hidden="true"></span>
+            <span><%= textoStatus %></span>
+          </p>
+        </div>
+
+        <dl class="dados-perfil">
+          <div class="dados-perfil__item">
+            <dt><span class="dados-perfil__numero" aria-hidden="true">01</span>Profissão</dt>
+            <dd><%= perfil.profissao %></dd>
+          </div>
+          <div class="dados-perfil__item">
+            <dt><span class="dados-perfil__numero" aria-hidden="true">02</span>Cidade</dt>
+            <dd><%= perfil.cidade %></dd>
+          </div>
+        </dl>
+
+        <div class="cartao-perfil__rodape" role="note">
+          <span class="cartao-perfil__nota-icone" aria-hidden="true">i</span>
+          <p>Dados fictícios armazenados localmente em SQLite para fins de aprendizagem.</p>
+        </div>
+      </div>
+    </article>
+
+    <aside class="referencia-marca" aria-labelledby="titulo-referencia">
+      <div class="referencia-marca__texto">
+        <p class="rotulo-secao">REFERÊNCIA DE DESIGN</p>
+        <h2 id="titulo-referencia">Uma inspiração, não uma reprodução.</h2>
+        <p>
+          Cores e elementos gráficos fazem referência à identidade pública do Itaú.
+          Esta interface é independente e não utiliza fontes proprietárias.
+        </p>
+        <a href="https://www.itau.com.br/feito-de-futuro">
+          Conheça a identidade visual do Itaú
+        </a>
+      </div>
+      <img
+        class="imagem-identidade"
+        src="https://www.itau.com.br/media/dam/m/535b6edcd427a9f9/original/Section-5_Carousel_card_01.png"
+        alt="Composição gráfica laranja apresentada pelo Itaú em sua página de identidade visual"
+        loading="lazy"
+        decoding="async">
+    </aside>
+  </main>
+
+  <footer class="rodape">
+    <p class="rodape__titulo">Projeto de estudo</p>
+    <p>Node.js · Express · EJS · Sequelize · SQLite</p>
+    <p>Sem vínculo, patrocínio ou aprovação do Itaú Unibanco.</p>
+  </footer>
+</body>
+</html>

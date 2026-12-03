@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#ff6200">
+  <title><%= titulo %> | Projeto educacional</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <a class="link-pular" href="#conteudo-principal">Pular para o conteúdo principal</a>
+
+  <div class="aviso-educacional" role="note" aria-label="Aviso sobre esta demonstração">
+    <span class="aviso-educacional__marca" aria-hidden="true"></span>
+    <p>
+      <strong>Projeto educacional independente.</strong>
+      Esta demonstração não é um serviço do Itaú.
+    </p>
+  </div>
+
+  <main id="conteudo-principal" class="conteudo conteudo--erro">
+    <section class="cartao-erro" aria-labelledby="titulo-erro">
+      <p class="rotulo-secao">NÃO FOI POSSÍVEL CONTINUAR</p>
+      <h1 id="titulo-erro"><%= titulo %></h1>
+      <p class="cartao-erro__mensagem"><%= mensagem %></p>
+      <a class="botao-voltar" href="/perfil">Voltar para o perfil</a>
+    </section>
+  </main>
+  <footer class="rodape">
+    <p>Projeto educacional independente, sem vínculo com o Itaú Unibanco.</p>
+  </footer>
+</body>
+</html>

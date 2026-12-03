@@ -1,0 +1,31 @@
+{
+  "name": "perfil_get_nodejs_itau_inspired",
+  "version": "1.0.0",
+  "description": "Projeto educacional de portifólio aplicando Node.JS utilizando a função GET.",
+  "homepage": "https://github.com/arthur07lopes/Perfil_Get_NODEJS_ITAU_INSPIRED#readme",
+  "bugs": {
+    "url": "https://github.com/arthur07lopes/Perfil_Get_NODEJS_ITAU_INSPIRED/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/arthur07lopes/Perfil_Get_NODEJS_ITAU_INSPIRED.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "3": "^2.1.0",
+    "ejs": "^7.0.2",
+    "express": "^5.3.0",
+    "sequelize": "^6.37.8",
+    "sqlite": "^5.1.1",
+    "sqlite3": "^6.0.1"
+  },
+  "keywords": []
+}
